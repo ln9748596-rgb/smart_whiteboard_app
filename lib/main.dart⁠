@@ -1,0 +1,12 @@
+my_app/
+├── .github/
+│   └── workflows/
+│       └── build.yml
+├── pubspec.yaml
+├── android/
+│   └── app/
+│       └── src/
+│           └── main/
+│               └── AndroidManifest.xml
+└── lib/
+    └── main.dart
